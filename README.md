@@ -11,6 +11,10 @@ npm run dev
 
 Vite prints the local URL in the terminal (usually `http://localhost:5173`). Build a production bundle with `npm run build`, or preview it with `npm run preview`.
 
+## Publish with GitHub Pages
+
+The repository includes a GitHub Actions workflow at `.github/workflows/deploy.yml`. On GitHub, open **Settings → Pages**, select **GitHub Actions** as the build and deployment source, and save. Each push to `main` then builds and deploys the site automatically. The expected project URL is `https://skrizz447.github.io/betta-royale/` once the first Actions deployment succeeds.
+
 ## Interaction
 
 - Use the top navigation, mouse wheel, or arrow keys to move between Betta, Fins & Colour, Anatomy and Layered View.
